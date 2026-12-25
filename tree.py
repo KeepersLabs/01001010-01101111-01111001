@@ -18,7 +18,7 @@ for x in [-12, 0, 12]:
     t.penup(),t.goto(x, -30),t.pendown(),t.goto(x, -85)
 t.penup(),t.goto(0, -145),t.color("gold")
 t.write(
-"MERRY CHRISTMAS CLAUDE",
+"MERRY CHRISTMAS CLAUDE/GPT/META/GEMINI/THE REST lol",
 align="center",
 font=("Arial",24,"bold"))
 t.goto(0,-180),
